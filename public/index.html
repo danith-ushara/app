@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>FromScratch Messenger</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="brand">Messenger</div>
+      <div id="authBox">
+        <input id="email" placeholder="email" />
+        <input id="password" placeholder="password" type="password" />
+        <input id="displayName" placeholder="display name (optional)" />
+        <div class="row">
+          <button id="btnRegister">Register</button>
+          <button id="btnLogin">Login</button>
+        </div>
+      </div>
+
+      <div id="userBox" style="display:none">
+        <div id="me"></div>
+        <button id="btnRefreshUsers">Refresh users</button>
+        <div id="usersList"></div>
+        <h3>Your Chats</h3>
+        <div id="chatsList"></div>
+        <button id="btnNewChat">New 1:1 Chat</button>
+        <button id="btnNewGroup">New Group (prompt)</button>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div id="chatHeader">Select a chat</div>
+      <div id="messages"></div>
+      <div id="composer" style="display:none">
+        <input id="msgInput" placeholder="Write a message..." />
+        <input id="fileInput" type="file" />
+        <button id="sendBtn">Send</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
